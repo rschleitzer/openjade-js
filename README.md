@@ -1,5 +1,7 @@
 # OpenJade-JS
 
+> **This project is discontinued** (December 2026). The repository stays as it is, to be read; nothing is fixed or released any more. Its successor is [dazzle](https://github.com/rschleitzer/dazzle), OpenSP and OpenJade ported to Scaly, with a PDF backend of its own: programs for macOS, Linux and Windows, and a WebAssembly build that runs in a browser and under Node. For .NET there is [dazzle-net](https://github.com/rschleitzer/dazzle-net).
+
 A faithful 1:1 port of OpenSP and OpenJade from C++ to TypeScript, preserving all original algorithms, names, and logic.
 
 ## What is this?
